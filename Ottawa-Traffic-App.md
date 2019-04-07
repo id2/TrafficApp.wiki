@@ -15,3 +15,4 @@ This was a group project, although I contributed a lot into it. My contributions
 - Made Microsoft SQL be able to connect to our restful interface by adding jdbc connection pool and resource
 - http call to the rest interface implemented by the backend
 - Created a web-based project for administrators only that allows one to create, read, update and delete (CRUD) users or cameras in the database.
+- Worked with one of my teammates on the JSON Camera List and Maps
