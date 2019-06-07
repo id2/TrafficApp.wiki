@@ -11,7 +11,7 @@ This was a group project, although I contributed a lot into it. My contributions
 - Added french camera names to the database to be used for French users
 - Internationalization
 - Made the Camera names display in french and added the french names to a separate SQL database.
-- Created search bar in camera list pages
+- Created search bar in camera list that updates as you type the street name
 - Made Microsoft SQL be able to connect to our restful interface by adding jdbc connection pool and resource
 - http call to the rest interface implemented by the backend
 - Created a web-based project for administrators only that allows one to create, read, update and delete (CRUD) users or cameras in the database.
